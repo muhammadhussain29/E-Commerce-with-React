@@ -1,44 +1,18 @@
 import React, { useRef, useEffect, useState } from 'react';
 import TestimonalCard from './TestimonalCard';
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-
-const data = [
-  {
-    "Name": "Sarah Johnson",
-    "Description": "FashionVista has completely transformed my wardrobe! The quality of their clothing is unmatched, and the customer service was top-notch. I'm in love with their collection.",
-    "Location": "Los Angeles, USA",
-    "Rating": "⭐⭐⭐⭐⭐"
-  },
-  {
-    "Name": "Michael Lee",
-    "Description": "Every piece I’ve bought from FashionVista has been perfect. The attention to detail and the unique designs keep me coming back for more!",
-    "Location": "Toronto, Canada",
-    "Rating": "⭐⭐⭐⭐⭐"
-  },
-  {
-    "Name": "Emily Davis",
-    "Description": "FashionVista is my go-to for trendy, high-quality fashion. Their delivery is always on time, and I’ve received so many compliments on their items.",
-    "Location": "Sydney, Australia",
-    "Rating": "⭐⭐⭐⭐⭐"
-  },
-  {
-    "Name": "Raj Patel",
-    "Description": "I love the range and variety at FashionVista. From casual wear to formal outfits, they have everything I need. Plus, their prices are very reasonable.",
-    "Location": "London, UK",
-    "Rating": "⭐⭐⭐⭐⭐"
-  }
-];
+import { testimonalData } from '../constant/dummyData';
 
 const Testimonal = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const slidesRef = useRef(null);
 
   const goPrev = () => {
-    setCurrentSlide((prev) => (prev === 0 ? data.length - 1 : prev - 1));
+    setCurrentSlide((prev) => (prev === 0 ? testimonalData.length - 1 : prev - 1));
   };
 
   const goNext = () => {
-    setCurrentSlide((prev) => (prev === data.length - 1 ? 0 : prev + 1));
+    setCurrentSlide((prev) => (prev === testimonalData.length - 1 ? 0 : prev + 1));
   };
 
   return (
@@ -54,9 +28,9 @@ const Testimonal = () => {
         <div
           ref={slidesRef}
           className="flex transition-transform duration-500 ease-in-out"
-          style={{ transform: `translateX(-${currentSlide * 100}%)`, width: `${data.length * 100}%` }}
+          style={{ transform: `translateX(-${currentSlide * 100}%)`, width: `${testimonalData.length * 100}%` }}
         >
-          {data.map((elem, index) => (
+          {testimonalData.map((elem, index) => (
             <div key={index} className="w-full flex-shrink-0 flex justify-center">
               <TestimonalCard data={elem} />
             </div>

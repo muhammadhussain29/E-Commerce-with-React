@@ -8,6 +8,7 @@ import heroImg3 from '../Media/hero-3.png';
 import heroImg4 from '../Media/hero-4.png';
 import { Timeline } from 'gsap/gsap-core'
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
+import { slidesData } from '../constant/dummyData';
 
 const Hero = () => {
 
@@ -164,33 +165,6 @@ const Hero = () => {
   const slides = [slideRefs[0], slideRefs[1], slideRefs[2], slideRefs[3]]; // Array of slide refs
   const [position, setPosition] = useState(0); // Current slide index
 
-  let data = [
-    {
-      mainHeading: "Elevate Your Style with FashionVista",
-      subText: "Discover the Latest Trends",
-      para: "Explore our exclusive collection of the latest fashion trends that blend style with comfort. From timeless classics to bold new statements, find everything you need to express your unique style. Shop now and enjoy free shipping on orders over $50!",
-      btn: "shop now"
-    },
-    {
-      mainHeading: "Discover Your Style",
-      para: "Explore our curated collection of men's clothing, where classic designs meet contemporary trends. From tailored suits to casual wear, find pieces that define your personal style and make a statement wherever you go.",
-      subText: "Timeless Fashion for the Modern Man",
-      btn: "shop for men"
-    },
-    {
-      mainHeading: "Embrace Elegance",
-      para: "Uncover a world of fashion with our stunning range of women's apparel. Whether you're searching for glamorous evening wear or everyday essentials, our selection offers elegance and comfort to match every occasion and taste.",
-      subText: "Chic and Sophisticated Styles",
-      btn: "shop for women"
-    },
-    {
-      mainHeading: "Perfect Your Look",
-      para: "Complete your outfits with our exclusive accessories collection. From statement jewelry to stylish bags and belts, find the perfect finishing touches that add a unique flair and elevate your fashion game to the next level.",
-      subText: "Accessories That Define Your Style",
-      btn: "view accessories"
-    }
-  ]
-
   return (
     <div className='relative top-0 w-full md:h-screen md:pb-0 pb-20 bg-zinc-200'>
 
@@ -199,7 +173,7 @@ const Hero = () => {
 
       <div id='shape' className='md:block hidden absolute bottom-[25vh] right-[8vw] bg-orange-500 xl:w-[400px] xl:h-[400px] lg:w-[320px] lg:h-[320px] md:w-[280px] md:h-[280px]'></div>
 
-      {data.map((elem, index) => (
+      {slidesData.map((elem, index) => (
         <HeroContent
           key={index}
           ref={slideRefs[index]}
@@ -209,7 +183,7 @@ const Hero = () => {
       ))}
 
       <div id='slider-dots' className="flex mt-5 gap-1 absolute bottom-10 right-1/2 translate-x-1/2 z-20">
-        {data.map((_, index) => (
+        {slidesData.map((_, index) => (
           <div key={index} className={`rounded-full p-2 ${index === position ? 'bg-orange-500' : 'bg-orange-500/50'}`}></div>
         ))}
       </div>
