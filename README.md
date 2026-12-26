@@ -1,110 +1,60 @@
-# FashionVista 👗
+# FashionVista
 
-**FashionVista** is a modern and fully responsive e-commerce landing page built with **React**, **Vite**, **Tailwind CSS**, and **GSAP**. It showcases stylish fashion products with engaging animations, clean UI, and a smooth user experience. This project emphasizes frontend design and animation to deliver a visually appealing, user-friendly interface suitable for a fashion brand or online store.
+A storefront landing page for a fashion brand, with an animated hero and a working cart.
 
+**[Live demo](https://muhammadhussain29.github.io/E-Commerce-with-React/)**
 
-## 🧑‍💻 Live Preview
+![FashionVista page from top to bottom](preview/preview_image.jpg)
 
-> [Check Live Demo](https://muhammadhussain29.github.io/E-Commerce-with-React/) 
+## Features
 
----
+- Hero slider with text, image and shape animations made with GSAP
+- Navbar that hides on scroll down and returns on scroll up
+- Cart with quantities, totals and removal
+- Product cards, blog previews, customer testimonials and an FAQ
+- Works on phones and desktops
 
-## 🚀 Features
+This is a front-end demo. The cart lasts until the page is reloaded, there is no checkout, and the products, reviews and figures are sample content.
 
-- 🔥 **Animated Landing Page** using **GSAP**
-- 🧭 **Smooth Navigation Bar** with hover effects
-- 🛍️ **Product Showcase Grid** with ratings and prices
-- 📢 **Promotional Hero Section** with call-to-action
-- 🧩 **Why Choose Us** information section
-- 📰 **Blog Section** to highlight fashion tips
-- 💬 **Customer Testimonials** with dynamic styling
-- ❓ **FAQ Accordion** for common questions
-- 📱 **Fully Responsive Design** across all screen sizes
-- 🎨 Built using **React**, **Tailwind CSS**, and **React Icons**
+## Built with
 
----
+React 18, Vite, Tailwind CSS, GSAP and React Icons.
 
-## 🛠️ Tech Stack
+## Run it locally
 
-| Technology       | Usage                                 |
-|------------------|----------------------------------------|
-| React            | Frontend UI                            |
-| Vite             | Development & Build Tool               |
-| Tailwind CSS     | Styling & Layout                       |
-| GSAP             | Animations                             |
-| @gsap/react      | React integration with GSAP            |
-| React Icons      | Icon library for UI                    |
+You need Node.js 20 or newer.
 
----
-
-## 📁 Folder Structure
-
-```
-fashionvista/
-├── public/
-│   └── ...
-├── src/
-│   ├── assets/             # Images & assets
-│   ├── components/         # Reusable UI components
-│   ├── pages/              # Main page sections (Home, Shop, Blog, etc.)
-│   ├── App.jsx             # Main app layout
-│   ├── main.jsx            # App entry point
-│   └── index.css           # Tailwind + custom styles
-├── tailwind.config.js      # Tailwind configuration
-├── vite.config.js          # Vite configuration
-├── package.json            # Dependencies and scripts
-└── README.md
+```bash
+git clone https://github.com/muhammadhussain29/E-Commerce-with-React.git
+cd E-Commerce-with-React
+npm install
+npm run dev
 ```
 
----
+Vite prints the address, usually `http://localhost:5173/E-Commerce-with-React/`.
 
-## 📦 Installation & Setup
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Starts the development server |
+| `npm run build` | Builds the site into `dist` |
+| `npm run preview` | Serves the build |
+| `npm run lint` | Runs ESLint |
+| `npm run deploy` | Builds and publishes to GitHub Pages |
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/muhammadhussain29/E-Commerce-with-React.git
-   ```
+## Project structure
 
-2. **Install dependencies**
-   ```bash
-   npm install
-   ```
+```
+src/
+├── assets/images/      Hero and product images
+├── components/
+│   ├── layout/         Navbar and footer
+│   ├── home/           The sections of the page and their cards
+│   └── cart/           The cart panel
+├── data/content.js     All text, products and reviews
+├── hooks/useCart.js    Cart items and totals
+└── pages/Home.jsx
+```
 
-3. **Start the development server**
-   ```bash
-   npm run dev
-   ```
+## Author
 
-4. **Build for production**
-   ```bash
-   npm run build
-   ```
-
-5. **Preview the production build**
-   ```bash
-   npm run preview
-   ```
-
----
-
-## 📸 Screenshots
-
-![FashionVista Preview](preview/preview_image.jpg)
-
----
-
-## 🤝 Credits
-
-- Built with ❤️ by [Muhammad Hussain Mughal](https://www.linkedin.com/in/muhammad-hussain-mughal-213069248/)
-
----
-
-## 📜 License
-
-This project is licensed under the [MIT License](LICENSE).
-
----
-
-## 🙌 Feedback & Contributions
-
-Feel free to fork the repo, raise issues, or submit PRs if you find ways to improve this project.
+[Muhammad Hussain](https://www.linkedin.com/in/muhammad-hussain-mughal-213069248/)

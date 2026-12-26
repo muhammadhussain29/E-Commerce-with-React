@@ -1,14 +1,14 @@
-import React, { useRef, useEffect, useState } from 'react'
+import { useRef, useState } from 'react'
 import HeroContent from './HeroContent'
 import { useGSAP } from '@gsap/react'
 import gsap from 'gsap'
-import heroImg1 from '../Media/hero-1.png';
-import heroImg2 from '../Media/hero-2.png';
-import heroImg3 from '../Media/hero-3.png';
-import heroImg4 from '../Media/hero-4.png';
+import heroImg1 from '../../assets/images/hero-1.png';
+import heroImg2 from '../../assets/images/hero-2.png';
+import heroImg3 from '../../assets/images/hero-3.png';
+import heroImg4 from '../../assets/images/hero-4.png';
 import { Timeline } from 'gsap/gsap-core'
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-import { slidesData } from '../constant/dummyData';
+import { slidesData } from '../../data/content';
 
 const Hero = () => {
 
@@ -57,9 +57,6 @@ const Hero = () => {
 
   // Animation For Forward/Backward Buttons
   let buttonAnimation = (currentIndex, nextIndex) => {
-    console.log(currentIndex);
-    console.log(nextIndex);
-
     const slideGo = slides[currentIndex]
     const slideCome = slides[nextIndex]
 
@@ -140,8 +137,6 @@ const Hero = () => {
           opacity: 1,
           x: 0, // Reset to original state
         });
-
-        console.log("Reset complete");
       }
     });
   } // Animation For Forward/Backward Buttons Ends

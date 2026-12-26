@@ -1,6 +1,5 @@
-import React from 'react'
 import WhyUsCard from './WhyUsCard'
-import { whyUsData } from '../constant/dummyData'
+import { whyUsData } from '../../data/content'
 
 const WhyUs = () => {
     return (

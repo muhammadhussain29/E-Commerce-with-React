@@ -1,4 +1,3 @@
-import React from 'react'
 import RecentBlogCard from "./RecentBlogCard";
 
 const BlogsSection = ({ heading , subheading , blogs }) => {
@@ -10,9 +9,9 @@ const BlogsSection = ({ heading , subheading , blogs }) => {
     
           {/* Blog Cards Grid */}
           <div className="flex justify-between flex-wrap mt-10 gap-4">
-            {blogs.map((elem, index) => {
-              return <RecentBlogCard elem={elem} />
-            })}
+            {blogs.map((elem) => (
+              <RecentBlogCard key={elem.title} elem={elem} />
+            ))}
           </div>
         </section>
   )

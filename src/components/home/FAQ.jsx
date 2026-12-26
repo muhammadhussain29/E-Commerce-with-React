@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 
 const FAQ = ({ heading , subheading , faqs }) => {
   const [openIndex, setOpenIndex] = useState(null);

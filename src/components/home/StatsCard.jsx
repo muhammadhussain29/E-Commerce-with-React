@@ -1,5 +1,3 @@
-import React from 'react'
-
 const StatsCard = (props) => {
   return (
     <div className="bg-zinc-100 flex flex-col sm:w-auto w-full items-center text-zinc-700 p-3 rounded-xl">

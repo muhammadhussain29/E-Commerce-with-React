@@ -22,3 +22,12 @@ body{
 .card:hover img{
     transform: scale(1.1);
 }
+
+/* Buttons shared by the cart and the testimonials */
+.button {
+    @apply rounded-full bg-orange-500 text-white hover:bg-orange-700;
+}
+
+.gray-bg-button {
+    @apply bg-zinc-700 text-white hover:bg-zinc-900;
+}

@@ -1,4 +1,3 @@
-import React from 'react';
 import { FaFacebook, FaInstagram, FaPhoneAlt, FaLocationArrow } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
 // import { Link } from 'react-router-dom';
@@ -59,7 +58,7 @@ const Footer = () => {
                 {/* Newsletter Signup */}
                 <div className="w-full md:w-1/4">
                     <h3 className="md:text-3xl text-2xl font-bold">Reach Out to Us</h3>
-                    <p className="text-sm md:mt-2 mt-1">Have questions or need assistance? Drop us a message, and we'll get back to you soon!</p>
+                    <p className="text-sm md:mt-2 mt-1">Have questions or need assistance? Drop us a message, and we&apos;ll get back to you soon!</p>
                     <form className="md:mt-3 mt-2 md:space-y-3 space-y-1">
                         <input
                             type="email"

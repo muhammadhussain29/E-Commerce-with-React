@@ -1,7 +1,7 @@
-import React, { forwardRef } from 'react';
+import { forwardRef } from 'react';
 import { FaQuoteRight } from 'react-icons/fa';
 
-const TestimonalCard = forwardRef(({ data }, ref) => {
+const TestimonialCard = forwardRef(({ data }, ref) => {
   return (
     <div ref={ref} className='w-full flex justify-center px-3'>
       <div className="relative lg:w-[500px] md:w-[400px] sm:w-[300px] w-[230px] h-[270px] bg-orange-500 rounded-xl after:absolute before:absolute before:top-[10px] after:bottom-[10px] md:before:left-[-100px] before:left-[-50px] md:after:right-[-100px] after:right-[-50px] after:rounded-full before:rounded-full md:after:w-[150px] after:w-[80px] md:before:w-[150px] before:w-[80px] md:after:h-[150px] after:h-[80px] md:before:h-[150px] before:h-[80px] after:z-[-10] before:z-[-10] after:bg-orange-500/50 before:bg-orange-500/50">
@@ -24,4 +24,6 @@ const TestimonalCard = forwardRef(({ data }, ref) => {
   );
 });
 
-export default TestimonalCard;
+TestimonialCard.displayName = "TestimonialCard";
+
+export default TestimonialCard;

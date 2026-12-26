@@ -1,6 +1,6 @@
 import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
-import React, { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { IoMenu } from "react-icons/io5";
 import { FaSearch, FaShoppingCart } from "react-icons/fa";
 

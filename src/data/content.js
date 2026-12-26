@@ -1,11 +1,11 @@
-import polo1 from "../Media/Products/polo-shirt-1.png";
-import tshirt1 from "../Media/Products/t-shirt-1.png";
-import shirt1 from "../Media/Products/dress-shirt-1.png";
-import lawn1 from "../Media/Products/lawn-suit-1.png";
-import lawn2 from "../Media/Products/lawn-suit-2.png";
-import lawn3 from "../Media/Products/lawn-suit-3.png";
-import jeans1 from "../Media/Products/jeans-1.png";
-import watch1 from "../Media/Products/watch-1.png";
+import polo1 from "../assets/images/Products/polo-shirt-1.png";
+import tshirt1 from "../assets/images/Products/t-shirt-1.png";
+import shirt1 from "../assets/images/Products/dress-shirt-1.png";
+import lawn1 from "../assets/images/Products/lawn-suit-1.png";
+import lawn2 from "../assets/images/Products/lawn-suit-2.png";
+import lawn3 from "../assets/images/Products/lawn-suit-3.png";
+import jeans1 from "../assets/images/Products/jeans-1.png";
+import watch1 from "../assets/images/Products/watch-1.png";
 
 export const slidesData = [
   {

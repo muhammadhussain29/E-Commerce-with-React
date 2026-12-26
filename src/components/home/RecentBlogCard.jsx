@@ -1,5 +1,3 @@
-import React from "react";
-
 const RecentBlogCard = ({ elem }) => {
   return (
     <div className="mx-auto mt-5 px-4 md:w-[30%] w-full">
@@ -38,16 +36,6 @@ const RecentBlogCard = ({ elem }) => {
       </div>
     </div>
   );
-};
-
-// Default Props for testing
-RecentBlogCard.defaultProps = {
-  title: "The Ultimate Gym Routine for Strength",
-  author: "John Doe",
-  date: { day: "15", month: "MAR" },
-  comments: "85",
-  excerpt: "Boost your strength with this expert-approved routine!",
-  image: "/images/gallery5.jpg",
 };
 
 export default RecentBlogCard;

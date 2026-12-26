@@ -1,9 +1,9 @@
-import React, { useRef, useEffect, useState } from 'react';
-import TestimonalCard from './TestimonalCard';
+import { useRef, useState } from 'react';
+import TestimonialCard from './TestimonialCard';
 import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
-import { testimonalData } from '../constant/dummyData';
+import { testimonalData } from '../../data/content';
 
-const Testimonal = () => {
+const Testimonials = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const slidesRef = useRef(null);
 
@@ -32,7 +32,7 @@ const Testimonal = () => {
         >
           {testimonalData.map((elem, index) => (
             <div key={index} className="w-full flex-shrink-0 flex justify-center">
-              <TestimonalCard data={elem} />
+              <TestimonialCard data={elem} />
             </div>
           ))}
         </div>
@@ -49,4 +49,4 @@ const Testimonal = () => {
   );
 };
 
-export default Testimonal;
+export default Testimonials;

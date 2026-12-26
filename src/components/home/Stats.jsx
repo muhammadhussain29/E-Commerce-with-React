@@ -1,6 +1,5 @@
-import React from 'react'
 import StatsCard from './StatsCard';
-import { statsData } from '../constant/dummyData';
+import { statsData } from '../../data/content';
 
 
 const stats = () => {

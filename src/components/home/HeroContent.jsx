@@ -1,4 +1,4 @@
-import React, { forwardRef } from 'react'
+import { forwardRef } from 'react'
 
 const HeroContent = forwardRef((props, ref) => {
     return (
@@ -15,5 +15,7 @@ const HeroContent = forwardRef((props, ref) => {
         </div>
     )
 })
+
+HeroContent.displayName = "HeroContent"
 
 export default HeroContent

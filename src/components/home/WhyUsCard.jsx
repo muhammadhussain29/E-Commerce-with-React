@@ -1,5 +1,3 @@
-import React from 'react'
-
 const WhyUsCard = (props) => {
     return (
         <div className="flex flex-col px-9 py-3 my-4 lg:w-1/4 md:w-2/5 w-full mx-1 border rounded-xl overflow-hidden shadow-xl bg-zinc-200">
